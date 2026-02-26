@@ -1,6 +1,6 @@
-# demo_crud
+# Task Manager
 
-A new Flutter project.
+Demo of Task manager build in Flutter.
 
 ## Getting Started
 
